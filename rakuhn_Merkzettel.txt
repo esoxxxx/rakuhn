@@ -50,6 +50,9 @@ ToDo Webseite (Ina):
 
 
 ToDo Sebi Webseite:
+[] Checken, ob WA oder WA Business eingebunden wurde. Darf nur Business Variante einbinden!
+[] Hinweis beim howern über dem Icon/Link von WhatsApp: Ein kurzer Hinweis direkt neben dem Button, wie z.B.: „Mit dem Klick auf den Link öffnet sich WhatsApp. Es gelten die Datenschutzhinweise von WhatsApp und unserer Website.“
+[] Keine verdeckten Requests: Stellen Sie sicher, dass Ihr 11ty-Build beim Generieren der Seiten keine externen Skripte (wie z. B. unbemerkt mitinstallierte npm-Pakete für Icons oder Analytics) im finalen HTML hinterlässt.
 [] News-Blog einfügen, der ab und zu mit aktuellen Infos von mir gefüllt wird. (z.B. Ab sofort gibt es eine neue Mütze im Angebot)
 [] FAQ auch in Kopfzeile?
 [] Video auf Startseite (Zeitlupe) (Bsp. Metzgerei Scherer)
