@@ -7,7 +7,7 @@
     </span>
     rakuhn
   </a>
-  {% if page.url !== '/' %}
+  {% if page.url and page.url !== '/' %}
   {% if '/products/' in page.url %}
     {% set backUrl = '/#kategorien' %}
   {% elif '/gifts/' in page.url %}
