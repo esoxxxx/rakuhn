@@ -2,7 +2,7 @@
 name: Haarbänder
 layout: layouts/product-detail.njk
 price: 13,00 €
-icon: "/assets/img/products/haarbaender/20260304_125321.webp"
+icon: "/assets/img/products/haarbaender/rakuhn-baby-geschenk-haarband-knotenhaarband-herzen-herzchen-rosa-weiss.webp"
 iconPosition: "center 25%"
 order: 3
 tags:
