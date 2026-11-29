@@ -820,6 +820,8 @@
     border: 1px solid var(--border);
     border-radius: 20px;
     padding: 1.5rem;
+    position: relative;
+    overflow: hidden;
   }
 
   .about-step-num {
@@ -830,6 +832,8 @@
     line-height: 1;
     flex-shrink: 0;
     min-width: 2.2rem;
+    position: relative;
+    z-index: 1;
   }
 
   .about-step-content strong {
